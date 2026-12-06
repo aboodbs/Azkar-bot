@@ -27,16 +27,11 @@
   "sent_special": {
     "fajr": "2026-12-06",
     "asr": "2026-12-06",
-    "sunday_evening": "2026-11-29",
+    "sunday_evening": "2026-12-06",
     "wednesday_evening": "2026-12-02",
     "friday_first": "2026-12-04"
   },
   "log": [
-    {
-      "time": "2026-12-06 15:00",
-      "kind": "azkar",
-      "preview": "لا إله إلا اللّٰه"
-    },
     {
       "time": "2026-12-06 15:15",
       "kind": "azkar",
@@ -131,6 +126,11 @@
       "time": "2026-12-06 19:45",
       "kind": "azkar",
       "preview": "لا حول ولا قوة إلا باللّٰه"
+    },
+    {
+      "time": "2026-12-06 20:00",
+      "kind": "sunday_evening",
+      "preview": "قال رسول الله ﷺ: (تُعرَض الأعمال يوم الاثنين والخميس فأحبّ أ"
     }
   ],
   "paused": false
